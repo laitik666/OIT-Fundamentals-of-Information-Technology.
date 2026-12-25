@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="900" height="560" fill="#f7f7f7"/>
+<text x="450" y="45" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#172b4d">Упрощённая схема процессора</text>
+<rect x="110" y="90" width="680" height="390" rx="24" fill="#d9ead3" stroke="#38761d" stroke-width="5"/>
+<rect x="180" y="160" width="230" height="120" rx="12" fill="#cfe2f3" stroke="#134f5c" stroke-width="3"/>
+<text x="295" y="210" text-anchor="middle" font-family="Arial" font-size="23" fill="#073763">Устройство</text><text x="295" y="240" text-anchor="middle" font-family="Arial" font-size="23" fill="#073763">управления</text>
+<rect x="490" y="160" width="230" height="120" rx="12" fill="#fff2cc" stroke="#bf9000" stroke-width="3"/>
+<text x="605" y="210" text-anchor="middle" font-family="Arial" font-size="23" fill="#7f6000">АЛУ</text><text x="605" y="240" text-anchor="middle" font-family="Arial" font-size="17" fill="#7f6000">арифметика и логика</text>
+<rect x="180" y="330" width="230" height="90" rx="12" fill="#ead1dc" stroke="#741b47" stroke-width="3"/>
+<text x="295" y="382" text-anchor="middle" font-family="Arial" font-size="22" fill="#741b47">Регистры</text>
+<rect x="490" y="330" width="230" height="90" rx="12" fill="#d9d2e9" stroke="#674ea7" stroke-width="3"/>
+<text x="605" y="382" text-anchor="middle" font-family="Arial" font-size="22" fill="#351c75">Кэш-память</text>
+<g stroke="#333" stroke-width="4" fill="none"><path d="M410 220 H490"/><path d="M295 280 V330"/><path d="M605 280 V330"/><path d="M410 375 H490"/></g>
+<text x="450" y="525" text-anchor="middle" font-family="Arial" font-size="16" fill="#333">Упрощённое представление: реальные процессоры имеют более сложную архитектуру.</text>
+</svg>
